@@ -26,7 +26,8 @@ Welcome to **CPP-Learning** — a curated, hands‑on collection of C++ lessons 
 - **[Repository structure](#-repository-structure)**  
 - **[Cython folder inventory](#-cython-folder-inventory)**  
 - **[Lessons and examples L1 to L19](#-lessons-and-examples-l1-to-l19)**  
-- **[Setup](#-setup)**  
+- **[Setup](#-setup)**
+- **[Certification](#-certification)**
 - **[Conclusion](#-conclusion)**
 
 ---
@@ -158,6 +159,13 @@ This repository is organized to make learning progressive and practical. Use the
 
 4. **Build Cython modules**  
    Open `Cython/` and follow `setup.py` or `setuprect.py` instructions. Use the notebooks for guided examples.
+
+---
+
+<a name="-certification"></a>
+## ©️ Certificate
+
+![CPP Certificate](https://github.com/Kratugautam99/Wisdom-Primary-Repo/blob/main/Certifications/Images/C%2B%2B_Programming.png)
 
 ---
 
